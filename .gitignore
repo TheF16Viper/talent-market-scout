@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Local Cache & Artifacts
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Scratch tests
+test_job.py
+test_gemini.py
